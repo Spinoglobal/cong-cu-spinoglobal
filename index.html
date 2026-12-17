@@ -119,8 +119,8 @@ function cuocVTP(w){
 function cuocSPX(w){
   // SPX - w là cân tính cước (đã quy đổi ÷6000), làm tròn lên 0.5kg
   var wR = Math.ceil(w * 2) / 2;
-  if (wR <= 10) return 27000;
-  return 27000 + Math.ceil((wR - 10) / 0.5) * 5000;
+  if (wR <= 10) return 28000;
+  return 28000 + Math.ceil((wR - 10) / 0.5) * 5000;
 }
 function cuocTau(w, volM3, hasSize){
   // max(kg x 1.750, m3 x 525.000), tối thiểu 395k
